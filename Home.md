@@ -1,4 +1,4 @@
-Welcome to the ITS-FMS-Interface wiki!
+In the following section, several sequence diagrams will be shown to indicate the actors and operations that need to be performed in several example use-cases. The first set of sequence diagrams will contain more general setup/onboarding sequences followed by more use-case specific sequence diagrams. For each of the diagrams, we assume that the Pre-Shared API key and URL have been already provided to the FMS provider.
 
 ```mermaid
 sequenceDiagram
